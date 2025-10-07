@@ -1,3 +1,5 @@
 python-telegram-bot==20.3
 sympy==1.12
+aiohttp==3.8.4python-telegram-bot==20.3
+sympy==1.12
 aiohttp==3.8.4
